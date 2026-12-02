@@ -18,8 +18,6 @@ const LOCAL_IMGS = {
   '1x9zftvlU0JoSxQvigcJPJHJiT5asQSwa': 'gallery7',
   '1Ah4TGFnrTkEchULkKHb-TU3Rxvu5OX58': 'app_promo',
   '1ppJnCc4NpLR44CJ99uRNBJ_0nGGIH3JW': 'fsa',
-  '18Fv-OnqTF1hpwZAGxkOm4mDbYdvLFYsZ': 'guru1',
-  '1p8PhO5UOF-UF81CeSQ5DsFwKTyb8Xw4J': 'guru2',
   '1jXl3GrMLDhhzGQpVrn9drngYCw8638UB': 'chef1',
   '1Q4hSsI4PvBRcKGV_0HfKsLcj5aukpav8': 'chef2',
 };
@@ -80,7 +78,7 @@ export const CHEF_INFO = {
   bio: [
     "With over 25 years of experience in hospitality, Chef Deepak Singh Dhami is the talented chef bringing exceptional flavors to Delli Bites. His journey includes working at top 5-star hotels like Hyatt, Grand Hyatt, Intercontinental, Kempinski Group, and Leela Palace, where he played a key role in their success.",
     "At Delli Bites, Chef Deepak turns dining into something special. Each dish is thoughtfully prepared with his expertise and love for great food, making every bite a delightful experience.",
-    "Delli Bites isn’t just a restaurant—it’s a place where you can explore and enjoy the best in fine dining. Join us to experience the amazing flavors crafted by Chef Deepak Singh Dhami, where his passion for food shines in every dish."
+    "Delli Bites isn’t just a restaurant-it’s a place where you can explore and enjoy the best in fine dining. Join us to experience the amazing flavors crafted by Chef Deepak Singh Dhami, where his passion for food shines in every dish."
   ],
   images: {
     portrait: "1jXl3GrMLDhhzGQpVrn9drngYCw8638UB",
@@ -115,17 +113,12 @@ export const TRUST_BADGES = [
   {
     id: "1ppJnCc4NpLR44CJ99uRNBJ_0nGGIH3JW",
     name: "Food Hygiene Rating 5",
-    subtitle: "Highest FSA Standard Award"
-  },
-  {
-    id: "18Fv-OnqTF1hpwZAGxkOm4mDbYdvLFYsZ",
-    name: "Restaurant Guru Award",
-    subtitle: "Recognised for Authentic Flavours"
-  },
-  {
-    id: "1p8PhO5UOF-UF81CeSQ5DsFwKTyb8Xw4J",
-    name: "Recommended by Restaurant Guru",
-    subtitle: "Top Rated in Uxbridge"
+    subtitle: "Highest FSA Standard Award",
+    rating: 5,
+    status: "Very Good",
+    authority: "Food Standards Agency",
+    description:
+      "Awarded the highest possible Food Hygiene Rating by the UK Food Standards Agency, reflecting our daily commitment to spotless kitchens, safe food handling, and uncompromising standards."
   }
 ];
 
