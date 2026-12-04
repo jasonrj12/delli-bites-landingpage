@@ -7,7 +7,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#070504] border-t border-white/10 text-[#9b9185] pt-16 sm:pt-20 pb-10 relative overflow-hidden">
+    <footer className="bg-[#070504] border-t border-white/10 text-[#9b9185] pt-16 sm:pt-20 pb-28 lg:pb-10 relative overflow-hidden">
       
       {/* Subtle Warm Amber Corner Glow */}
       <div className="absolute bottom-0 right-0 w-[450px] h-[450px] bg-[#d97706]/5 rounded-full blur-[140px] pointer-events-none" />

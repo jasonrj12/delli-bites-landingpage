@@ -77,7 +77,7 @@ export default function Hero() {
             href={RESTAURANT_INFO.links.orderOnline}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider text-black bg-[#d97706] hover:bg-[#e59a35] transition-all hover:scale-105 active:scale-95 shadow-[0_10px_30px_rgba(217,119,6,0.35)] flex items-center gap-2 group"
+            className="hidden lg:flex px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider text-black bg-[#d97706] hover:bg-[#e59a35] transition-all hover:scale-105 active:scale-95 shadow-[0_10px_30px_rgba(217,119,6,0.35)] items-center gap-2 group"
           >
             <span>Order Online</span>
             <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -87,7 +87,7 @@ export default function Hero() {
             href={RESTAURANT_INFO.links.bookTable}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#f5f0e6] bg-black/40 backdrop-blur-md border border-white/25 hover:border-white/60 hover:bg-white/10 transition-all hover:scale-105 active:scale-95"
+            className="px-8 py-3.5 sm:py-4 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-black bg-[#d97706] hover:bg-[#e59a35] lg:text-[#f5f0e6] lg:bg-black/40 lg:backdrop-blur-md lg:border lg:border-white/25 lg:hover:border-white/60 lg:hover:bg-white/10 transition-all hover:scale-105 active:scale-95 shadow-[0_10px_30px_rgba(217,119,6,0.28)] lg:shadow-none"
           >
             Book a Table
           </a>

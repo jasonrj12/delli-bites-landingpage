@@ -32,6 +32,9 @@ export default function App() {
         {/* First Screen: Photographic Hero */}
         <Hero />
 
+        {/* Food Standards Agency Hygiene Rating (FSA 5) */}
+        <TrustBadges />
+
         {/* The True Taste of India in Uxbridge */}
         <ExperienceStory />
 
@@ -49,9 +52,6 @@ export default function App() {
 
         {/* The Love Behind Every Visit (Guest Quotes) */}
         <Testimonials />
-
-        {/* Food Standards Agency Hygiene Rating (FSA 5) */}
-        <TrustBadges />
 
         {/* Location, Hours & Map */}
         <ContactSection />
