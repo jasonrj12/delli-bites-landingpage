@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ShieldCheck, Maximize2, X } from 'lucide-react';
+import { Maximize2, X } from 'lucide-react';
 import { TRUST_BADGES, DRIVE_CDN } from '../data/restaurantData';
 
 const FSA_SCALE = [0, 1, 2, 3, 4, 5];
@@ -29,11 +29,6 @@ export default function TrustBadges() {
 
           {/* Left: FSA Rating Details & Visual 0–5 Scale */}
           <div className="lg:col-span-7 space-y-5 text-left">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#8cc63f]/10 border border-[#8cc63f]/30 text-[11px] uppercase tracking-[0.22em] text-[#a3d95b] font-semibold">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#8cc63f]" />
-              <span>{fsaBadge.authority}</span>
-            </div>
-
             <div className="space-y-2">
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-normal text-[#f5f0e6] leading-tight">
                 {fsaBadge.name}{' '}
@@ -68,15 +63,6 @@ export default function TrustBadges() {
                   Very
                   <br />
                   Good
-                </span>
-              </div>
-
-              <div className="text-xs text-[#9b9185] space-y-0.5">
-                <span className="block font-medium text-[#f5f0e6]">
-                  {fsaBadge.subtitle}
-                </span>
-                <span className="block text-[11px] tracking-wide">
-                  Operated with local authority • food.gov.uk/ratings
                 </span>
               </div>
             </div>

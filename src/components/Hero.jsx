@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { ArrowUpRight, MapPin, Star } from 'lucide-react';
+import { ArrowUpRight, MapPin } from 'lucide-react';
 import { HERO_IMAGES, DRIVE_CDN, RESTAURANT_INFO } from '../data/restaurantData';
 
 const SLIDE_INTERVAL = 5500; // 5.5 seconds per slide
@@ -96,16 +96,16 @@ export default function Hero() {
       </div>
 
       {/* Understated Bottom Bar */}
-      <div className="relative z-10 max-w-7xl mx-auto w-full pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#a89f92]">
+      <div className="relative z-10 max-w-7xl mx-auto w-full pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-3 items-center gap-4 text-xs text-[#a89f92]">
         
         {/* Location Left */}
-        <div className="flex items-center gap-1.5 text-[#f5f0e6]/90">
+        <div className="flex items-center justify-self-center sm:justify-self-start gap-1.5 text-[#f5f0e6]/90">
           <MapPin className="w-3.5 h-3.5 text-[#d97706]" />
           <span>40 Windsor Street, Uxbridge UB8 1AB</span>
         </div>
 
         {/* Minimal Slide Indicator Dots (Center) */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center justify-self-center gap-2">
           {HERO_IMAGES.map((_, i) => (
             <button
               key={i}
@@ -118,12 +118,6 @@ export default function Hero() {
               }`}
             />
           ))}
-        </div>
-
-        {/* Rating Right */}
-        <div className="flex items-center gap-1.5 text-[#f5f0e6]/90">
-          <Star className="w-3.5 h-3.5 fill-[#d97706] text-[#d97706]" />
-          <span>5-Star Rated Dining</span>
         </div>
 
       </div>
