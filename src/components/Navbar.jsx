@@ -17,7 +17,6 @@ import {
   BookOpen,
 } from 'lucide-react';
 import { RESTAURANT_INFO } from '../data/restaurantData';
-import { isChristmasSeason, getBrandLogo } from '../lib/christmasUtils';
 
 const NAV_LINKS = [
   { name: 'Home', href: '#' },
@@ -139,16 +138,12 @@ export default function Navbar() {
           <div className="flex items-center justify-between gap-6">
             <a href="#" className="flex items-center gap-3.5 group shrink-0">
               <div
-                className={`relative transition-transform duration-300 group-hover:scale-105 ${
-                  isChristmasSeason() ? 'w-14 h-14' : 'w-11 h-11 overflow-hidden'
-                }`}
+                className="relative w-11 h-11 overflow-hidden transition-transform duration-300 group-hover:scale-105"
               >
                 <img
-                  src={getBrandLogo()}
+                  src="/assets/delli_logo.png"
                   alt="Delli Bites"
-                  className={`w-full h-full object-contain ${
-                    isChristmasSeason() ? 'scale-[1.24] mix-blend-lighten' : ''
-                  }`}
+                  className="w-full h-full object-contain"
                   onError={(e) => {
                     e.target.style.display = 'none';
                   }}
@@ -239,16 +234,12 @@ export default function Navbar() {
             className="flex items-center gap-2.5 min-w-0 group"
           >
             <div
-              className={`shrink-0 transition-transform duration-300 group-active:scale-95 ${
-                isChristmasSeason() ? 'w-10 h-10' : 'w-8 h-8 overflow-hidden'
-              }`}
+              className="shrink-0 w-8 h-8 overflow-hidden transition-transform duration-300 group-active:scale-95"
             >
               <img
-                src={getBrandLogo()}
+                src="/assets/delli_logo.png"
                 alt="Delli Bites"
-                className={`w-full h-full object-contain ${
-                  isChristmasSeason() ? 'scale-[1.24] mix-blend-lighten' : ''
-                }`}
+                className="w-full h-full object-contain"
                 onError={(e) => {
                   e.target.style.display = 'none';
                 }}
